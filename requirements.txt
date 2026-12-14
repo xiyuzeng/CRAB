@@ -1,0 +1,13 @@
+# Validated on Python 3.10.
+# Install a CUDA-compatible PyTorch build separately if GPU embedding is needed.
+numpy==1.26.4
+requests==2.34.2
+pandas==2.1.4
+pyarrow==24.0.0
+scipy==1.15.3
+scikit-learn==1.7.2
+torch>=2.7,<2.8
+transformers==4.56.2
+sentence-transformers==5.5.1
+langchain-huggingface==1.0.0
+openai==2.38.0

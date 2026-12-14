@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+models/embeddingmodel/
+experiments/results/
+experiments/manifests/
+*.gguf
+*.safetensors
+
+# Private service configuration
+/models/model_info.json
+/models/model_info.local*.json

@@ -1,0 +1,11 @@
+{
+  "variance": 0.005,
+  "autocorrelation": 0.75,
+  "short_window": 10,
+  "long_window": 20,
+  "balanced_accuracy": 0.8143459915611815,
+  "sensitivity": 0.6666666666666666,
+  "specificity": 0.9620253164556962,
+  "n": 100,
+  "label": "EOS/nontermination proxy"
+}

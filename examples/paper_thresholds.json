@@ -1,0 +1,6 @@
+{
+  "variance": 0.12,
+  "autocorrelation": 0.55,
+  "short_window": 10,
+  "long_window": 20
+}
